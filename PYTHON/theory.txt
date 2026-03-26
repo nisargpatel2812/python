@@ -1,0 +1,77 @@
+-> python is a widely used general purpose , high level programing lang ,it was initially designed by GUIDO VAN ROSSUM
+in 1991 and developed by python software foundation
+
+-> it was mainly developed for emphasis on code reaadability ,and its syntax allows programmers to express concepts
+in fewer line of code
+
+-> it is a programing lan thats let you work quickly and integrate system more efficiently.
+
+-> it is interpreted ,object-oriented , programming , high-level programmibng lang with dynamic semantics
+
+-> it is high-level built in data structure, combined with dynamic typing and binding , make it  very attractive for 
+rapid application development 
+
+-> python supoorts modules and pakages , which encourage program modularity and code reuse 
+
+-> the python interpreter and the extensive standard library are available in source or binary form without 
+any charge for all major platform , and can be  freely distributed
+
+--------------------------------------
+
+DESIGNED TO BE EASY TO LEARN AND MASTER 
+
+- clean ,clear syntax
+- very few keuywords
+
+HIGHLY PORTABLE 
+
+- runs almost everywhere - hig and servers and workstations , down to windows CE uses machine independent byte-code
+
+EXTENSIBLE 
+
+- designed to bi EXTENSIBLE using c and c++
+- allow access to many external libraries
+
+CLEAN SYNTAX PLUS HIGH LEVEL DATA TYPES 
+
+- leads to fat coding (1st lang in many university)
+
+USES WHITE-SPACES TO DELIMIT code
+
+VARIABLE DONT NEED DECARATION
+
+REDUCE DEVELOPMENT TIME
+
+- code is 2-10X shorter than java c and c++
+
+IMPROVED PROGRAM MAINTENANCE
+
+- code is extremly readable
+
+LESS TRAINING 
+
+- it is very easy to learn 
+
+-------------------------------------------
+
+-> an interpreter translates high level instructions into a intermediate form , which it then execute ,in contrast 
+, a compiler translates high level instructions directly into machine lang
+
+-> to have interpreter to interpret and runs program
+
+-> ther are certain online interpreter like http://codead.org/ that can be used to start python without insatlling an 
+interpreter
+
+
+-------------------------------------------
+
+PRINT : it is an inbuilt function in python
+      
+       using of it we can display appropiate  msg on console screen 
+
+
+syntax ::  
+
+            print("msg")
+
+
